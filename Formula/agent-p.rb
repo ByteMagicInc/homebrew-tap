@@ -1,26 +1,26 @@
 class AgentP < Formula
   desc "A fast podcast downloader with customizable ID3 tagging"
   homepage "https://github.com/ByteMagicInc/AgentP"
-  version "0.5.1"
+  version "0.5.2"
   license "GPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/ByteMagicInc/AgentP/releases/download/v0.5.1/agent-p-v0.5.1-aarch64-apple-darwin.tar.gz"
-      sha256 "1fcf529e7092416ca2847b08b3c584cf4c95d5cb5b0bef14982a616a7ced2c2d"
+      url "https://github.com/ByteMagicInc/AgentP/releases/download/v0.5.2/agent-p-v0.5.2-aarch64-apple-darwin.tar.gz"
+      sha256 "7406fd77c1839e7b1131fd5ec974b5f9fedf1c81615deddd3d057d206990017a"
     else
-      url "https://github.com/ByteMagicInc/AgentP/releases/download/v0.5.1/agent-p-v0.5.1-x86_64-apple-darwin.tar.gz"
-      sha256 "4a64c26af83065d7c7b7e58810612c929760247cab696402fd0a28e0b7e4bc4f"
+      url "https://github.com/ByteMagicInc/AgentP/releases/download/v0.5.2/agent-p-v0.5.2-x86_64-apple-darwin.tar.gz"
+      sha256 "286a930e848c5818f6ce40a180ac174d07afc2b5bd918fded3e9e241f7354b36"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/ByteMagicInc/AgentP/releases/download/v0.5.1/agent-p-v0.5.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "59db727781c943ebf7114a242e4802a3246efed4ed68c1ca99ec2033b5a7dc3e"
+      url "https://github.com/ByteMagicInc/AgentP/releases/download/v0.5.2/agent-p-v0.5.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "30ab8c3ce784d8f0f2784530fe22de81baec37cbd349e9f97088c60d0115a3ba"
     else
-      url "https://github.com/ByteMagicInc/AgentP/releases/download/v0.5.1/agent-p-v0.5.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e63d51648424807786f64e0d9bbd490347af683560e8b14b38787c8c21ef1404"
+      url "https://github.com/ByteMagicInc/AgentP/releases/download/v0.5.2/agent-p-v0.5.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4f074c5ec34f14c04036ec2ece54a3f46879cbe8bfa633f2dac364877b10ef46"
     end
   end
 
